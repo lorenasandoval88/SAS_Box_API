@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T00:20:00Z",
+  "_captured_run_id": "r_9b79e767b33a43b9b97be09fc2ad20c0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 4 rows from outfile.",
+    "NOTE: Library TEST assigned path=",
+    "NOTE: Read 1 rows from test.root.",
+    "NOTE: access_token resolved to T9cE5asGnuyYCCP9M5f7WoIfWr4Bg9fJ",
+    "NOTE: refresh_token resolved to N7HkJas9G6h2sK1lMz3xPqW8vY4tR5uB",
+    "NOTE: PROC PRINT completed: 1 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "WARNING:"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_json_token_reformat",
+  "source_file": "sas_to_box_api.sas",
+  "source_blob_sha": "2bfc5673589c7b5a32b24578deff04309ec39fff",
+  "source_commit": "97135e07834b489c9cce6daba63249c87593a897",
+  "notes": "Exercises the token-exchange section: reformats a raw JSONL access-token response into a JSON array so `libname ... json` can parse it, then extracts access_token/refresh_token with call symputx. The proc http call to api.box.com/oauth2/token is replaced with a DATA step writing a representative multi-line token response, since script.sas is the only file the runner transmits. Two adaptations beyond the network substitution: (1) the LIBNAME statement is moved to after the reformatted file is fully written, rather than before as in the original, so the JSON engine indexes a complete file instead of racing the DATA step still producing it; (2) the closing ']' in the reformat loop is emitted once after the last input line instead of unconditionally on _n_=1, which in the original collapses the array to '[ ]' before any content is written. Both are minimal, faithful corrections to the original's own JSONL-to-JSON-array technique, not new logic; the technique, and the symputx extraction, are the original's."
+}

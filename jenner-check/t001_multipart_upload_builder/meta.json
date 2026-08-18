@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_multipart_upload_builder",
+  "source_file": "sas_to_box_api.sas",
+  "source_blob_sha": "2bfc5673589c7b5a32b24578deff04309ec39fff",
+  "source_commit": "97135e07834b489c9cce6daba63249c87593a897",
+  "notes": "Exercises the 'UPLOAD LOCAL FILE TO BOX' section: builds a raw multipart/form-data request body byte-by-byte (recfm=n / $CHAR1. copy loop) and computes the assembled body's size via fopen/fread/finfo/fclose. The hardcoded local file path (C:\\Users\\sandovall2\\Downloads\\test1.txt) is replaced with an inline DATA step writing a small stand-in file, since script.sas is the only file the runner transmits; the proc http upload call itself is left out (no network target). All local SAS logic — boundary construction, byte-level copy, fopen/finfo file sizing — runs unmodified from the original."
+}
