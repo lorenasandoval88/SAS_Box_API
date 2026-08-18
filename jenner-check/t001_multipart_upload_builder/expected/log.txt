@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref COPYFILE assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref copyfile (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_COPYFILE_980bb703428e4ce6955009b23f5e2cd6.tmp)
+NOTE: DATA _null_ completed. Output written to fileref copyfile (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_COPYFILE_980bb703428e4ce6955009b23f5e2cd6.tmp)
+NOTE: Fileref REQUEST assigned to temp file.
+NOTE: Fileref RESPTEXT assigned to temp file.
+NOTE: Fileref RESPHDRS assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref request (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+NOTE: DATA _null_ completed. Output written to fileref request (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+NOTE: DATA _null_
+
+NOTE: Writing to fileref request (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+NOTE: Reading from fileref copyfile (work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_COPYFILE_980bb703428e4ce6955009b23f5e2cd6.tmp)
+
+NOTE: Read 54 rows from copyfile.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA _null_
+
+NOTE: Writing to fileref request (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+NOTE: DATA _null_ completed. Output written to fileref request (/tmp/work/r_a49ee56d9cc548b386b660d34920619d/work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+NOTE: DATA _null_
+
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: multipart body assembled for boxfolderID=133596945131, updestfile=upload3.txt, FileSize= bytes.
+NOTE: DATA _null_
+
+NOTE: Reading from fileref request (work/c1b169a8-ffea-4383-9b3f-35c28392e270/jenner_temp_REQUEST_331c5c4265f14b39b6400fa0f43a90e3.tmp)
+
+NOTE: Read 100 rows from request.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+--foobar
+Content-Disposition: form-data; name="attributes"
+
+{"name":"upload3.txt", "parent":{"id":"13

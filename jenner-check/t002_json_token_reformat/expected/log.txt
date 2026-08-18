@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref OUTFILE assigned to temp file.
+NOTE: Fileref JSONFILE assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref outfile (/tmp/work/r_9b79e767b33a43b9b97be09fc2ad20c0/work/5cf2eeab-1dd4-4ac9-a5f7-c10afd385af6/jenner_temp_OUTFILE_7ca5bf5f12ec4064986192b609c94cc6.tmp)
+NOTE: DATA _null_ completed. Output written to fileref outfile (/tmp/work/r_9b79e767b33a43b9b97be09fc2ad20c0/work/5cf2eeab-1dd4-4ac9-a5f7-c10afd385af6/jenner_temp_OUTFILE_7ca5bf5f12ec4064986192b609c94cc6.tmp)
+NOTE: DATA _null_
+
+NOTE: Writing to fileref jsonfile (/tmp/work/r_9b79e767b33a43b9b97be09fc2ad20c0/work/5cf2eeab-1dd4-4ac9-a5f7-c10afd385af6/jenner_temp_JSONFILE_05118755f64b405681aa8c4c7b4812b0.tmp)
+NOTE: Reading from fileref outfile (work/5cf2eeab-1dd4-4ac9-a5f7-c10afd385af6/jenner_temp_OUTFILE_7ca5bf5f12ec4064986192b609c94cc6.tmp)
+
+NOTE: Read 4 rows from outfile.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library TEST assigned path=/tmp/work/r_9b79e767b33a43b9b97be09fc2ad20c0/work/5cf2eeab-1dd4-4ac9-a5f7-c10afd385af6/jenner_temp_JSONFILE_05118755f64b405681aa8c4c7b4812b0.tmp.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from test.root.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: access_token resolved to T9cE5asGnuyYCCP9M5f7WoIfWr4Bg9fJ
+NOTE: refresh_token resolved to N7HkJas9G6h2sK1lMz3xPqW8vY4tR5uB
+NOTE: PROC PRINT data=test.root
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
